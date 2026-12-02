@@ -43,6 +43,7 @@ CryStack is not signed with a paid certificate yet, so your system warns once.
 - Gives every pattern its own scale and offset, with normalize, auto spacing, overlay and gradient colours.
 - The pattern list is built for many files: filter, sort by name, value or file time, reorder by dragging, rename, and select several patterns to change at once.
 - Optional Kα2 ticks for lab XRD.
+- Auto labels: curve names and the legend can show the pressure, temperature and shot read from file names (`…_0303GPa_573K_10sec_0175` → `3.03 GPa, 573 K, shot 175`), with K ↔ °C conversion and a name pattern for names without units.
 
 **Reference peaks and unit cells**
 - Imports reference peaks from `.jcpds` cards, `.cif` structures or a simple text list, drawn as tick rows under the plot.
@@ -83,6 +84,7 @@ See [LICENSE](LICENSE). Third-party notices are inside every download (`THIRD_PA
 **주요 기능**
 - `.xy`, `.xye`, `.dat`, `.chi`, `.csv`, `.txt` 패턴 열기 (드래그 앤 드롭, CrysAlis `.dat` 자동 인식, 헤더의 파장 자동 읽기)
 - 2θ / d / Q 축 전환과 파장 설정, 패턴별 배율·오프셋, 많은 파일을 다루기 위한 정렬·필터·다중 선택
+- 파일 이름에서 압력·온도·shot 번호를 읽어 곡선 이름과 legend 만들기 (K ↔ °C 변환, 단위 없는 이름은 이름 패턴으로)
 - `.jcpds`, `.cif`, 텍스트 파일의 참조 피크 표시, 230개 공간군에서 단위격자를 만들어 격자상수를 바꾸며 피크 맞추기, hkl 라벨
 - 온도·시간·압력 시리즈 히트맵: 컬러맵, 대비, 차이 지도, 피크 밴드 추적(면적, 위치, FWHM, 격자상수)과 CSV 저장
 - 세션 저장, 화면과 같은 PNG / SVG / PDF 그림 내보내기, 데이터 `.xy` / `.csv` 내보내기
