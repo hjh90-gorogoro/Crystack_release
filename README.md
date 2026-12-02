@@ -59,6 +59,9 @@ CryStack is not signed with a paid certificate yet, so your system warns once.
 - Mouse: box zoom, right-click zoom out, middle-drag pan, double-click fit, and up to three markers showing 2θ, d and Q.
 - Saves the whole workspace as a session file (`.crystack`).
 - Exports figures as high-resolution PNG, SVG or PDF that match the screen, and data as `.xy` / `.dat` / `.chi`, one combined `.csv`, or a table of reference ticks.
+- Sizes figures for journals: one- and two-column widths for Nature, ACS, APS and Elsevier, at 300 or 600 dpi.
+- **Ctrl+C** copies the plot as an image to paste into slides or documents; **Ctrl+Shift+C** copies the markers (2θ, d, Q) as a table for a spreadsheet.
+- Peak marks: **Alt+click** a peak to put a symbol (`*`, `▼`, `†` …) or a phase name on its top; marks follow axis changes and appear in exported figures.
 - Ctrl+Z undoes a removal, a Clear or a session load.
 
 See `MANUAL_KO.html` in the download for every option.
@@ -88,5 +91,7 @@ See [LICENSE](LICENSE). Third-party notices are inside every download (`THIRD_PA
 - `.jcpds`, `.cif`, 텍스트 파일의 참조 피크 표시, 230개 공간군에서 단위격자를 만들어 격자상수를 바꾸며 피크 맞추기, hkl 라벨
 - 온도·시간·압력 시리즈 히트맵: 컬러맵, 대비, 차이 지도, 피크 밴드 추적(면적, 위치, FWHM, 격자상수)과 CSV 저장
 - 세션 저장, 화면과 같은 PNG / SVG / PDF 그림 내보내기, 데이터 `.xy` / `.csv` 내보내기
+- 논문용 그림: 저널 1단·2단 폭(Nature, ACS, APS, Elsevier)과 300 / 600 dpi, Ctrl+C로 그림 복사, Ctrl+Shift+C로 marker 표(2θ, d, Q) 복사
+- Peak mark: Alt+클릭으로 peak 꼭대기에 기호(`*`, `▼`, `†` …)나 상 이름 표시, 내보낸 그림에도 들어감
 
 자세한 사용법은 다운로드 파일 안의 `MANUAL_KO.html`을 보세요.
